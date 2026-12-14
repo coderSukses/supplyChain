@@ -25,6 +25,3 @@ Kitchen buat **RO** → Gudang **Setujui/Tolak** → **Catat Bahan Keluar** (sto
 - `database.sql` — 13 tabel sesuai class diagram + `log_aktivitas`
 - `config.php` — koneksi DB · `includes/` — fungsi, layout, menu per peran
 - Halaman: `login, dashboard, stok, barang, supplier, ro_*, po_*, permintaan_detail, pemesanan_buat, riwayat_*, histori, laporan, panduan`
-
-## Backup (NFR-7)
-`mysqldump -u root supply_restoran > backup_$(date +%F).sql` — jadwalkan dengan Task Scheduler / cron.
